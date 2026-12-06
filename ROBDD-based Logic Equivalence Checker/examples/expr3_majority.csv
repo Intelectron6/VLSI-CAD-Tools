@@ -1,0 +1,11 @@
+# Truth table CSV for f = A & B | B & C | A & C (majority)
+# Columns: A,B,C,f
+A,B,C,f
+0,0,0,0
+0,0,1,0
+0,1,0,0
+0,1,1,1
+1,0,0,0
+1,0,1,1
+1,1,0,1
+1,1,1,1

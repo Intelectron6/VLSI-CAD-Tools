@@ -1,0 +1,7 @@
+INPUTS A B C
+OUTPUTS f
+AND A B n1
+AND B C n2
+AND A C n3
+OR n1 n2 n4
+OR n4 n3 f

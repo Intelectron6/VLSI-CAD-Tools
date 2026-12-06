@@ -1,0 +1,5 @@
+INPUTS A B C
+OUTPUTS f
+NOT C n1
+AND A B n2
+OR n2 n1 f

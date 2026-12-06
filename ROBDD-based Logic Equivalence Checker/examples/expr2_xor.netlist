@@ -1,0 +1,4 @@
+INPUTS A B C
+OUTPUTS f
+XOR A B n1
+XOR n1 C f
